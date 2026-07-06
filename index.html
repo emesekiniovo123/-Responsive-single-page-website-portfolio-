@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josiah | Portfolio</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+header{
+background:#0d47a1;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h2{
+font-size:28px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#FFD54F;
+}
+
+section{
+padding:80px 10%;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:50px;
+color:#0d47a1;
+margin-bottom:15px;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+}
+
+.profile{
+flex:1;
+text-align:center;
+}
+
+.profile img{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+border:8px solid #0d47a1;
+box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+h2.section-title{
+text-align:center;
+font-size:35px;
+color:#0d47a1;
+margin-bottom:40px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-10px);
+}
+
+.skill i{
+font-size:45px;
+color:#0d47a1;
+margin-bottom:15px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.project-card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card h3{
+margin-bottom:15px;
+color:#0d47a1;
+}
+
+.recommendations{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.recommendation{
+background:white;
+padding:30px;
+border-left:6px solid #0d47a1;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+font-style:italic;
+}
+
+footer{
+background:#0d47a1;
+padding:30px;
+text-align:center;
+color:white;
+margin-top:50px;
+}
+
+.iconbutton{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#0d47a1;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.iconbutton:hover{
+background:#1565c0;
+transform:scale(1.1);
+}
+
+.iconbutton i{
+font-size:24px;
+color:white;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+.profile img{
+width:220px;
+height:220px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body id="home">
+
+<header>
+
+<h2>Josiah</h2>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#recommendations">Recommendations</a>
+</nav>
+
+</header>
+
+<!-- ABOUT -->
+
+<section id="about" class="hero fade">
+
+<div class="hero-text">
+
+<h1>Hello, I'm Josiah</h1>
+
+<p>
+
+I am a passionate and creative web developer dedicated to building responsive,
+accessible, and user-friendly web applications. I enjoy solving real-world
+problems with technology while continuously improving my programming and
+design skills. My goal is to develop modern digital solutions that provide
+excellent user experiences and deliver measurable value.
+
+</p>
+
+</div>
+
+<div class="profile">
+
+<!-- Unique Profile Image -->
+<img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvZmlsZXxlbnwwfHwwfHx8&auto=format&fit=crop&w=500&q=60"
+alt="Image of Josiah">
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills" class="fade">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+<i class="fab fa-html5"></i>
+<h3>HTML5</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-css3-alt"></i>
+<h3>CSS3</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-github"></i>
+<h3>Git & GitHub</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-mobile-alt"></i>
+<h3>Responsive Design</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-code"></i>
+<h3>Problem Solving</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="fade">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<h3>Personal Portfolio Website</h3>
+
+<p>
+
+Designed and developed a responsive portfolio website showcasing personal
+information, technical skills, projects, and recommendations using HTML,
+CSS, and JavaScript.
+
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>To-Do List Application</h3>
+
+<p>
+
+Built an interactive task management application with JavaScript that allows
+users to add, edit, delete, and manage daily tasks using local storage.
+
+</p>
+
+</div>
+
+<div class="project-card">
+
+<h3>Weather Dashboard</h3>
+
+<p>
+
+Developed a weather application that retrieves real-time weather information
+through an API and presents a clean, responsive interface for users.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RECOMMENDATIONS -->
+
+<section id="recommendations" class="fade">
+
+<h2 class="section-title">Recommendations</h2>
+
+<div class="recommendations">
+
+<div class="recommendation">
+
+"Josiah consistently demonstrates professionalism, creativity, and attention
+to detail. His ability to build clean, responsive websites makes him a
+valuable team member."
+
+<br><br>
+<strong>- Sarah Williams</strong>
+
+</div>
+
+<div class="recommendation">
+
+"Working with Josiah was a great experience. He communicates effectively,
+learns quickly, and delivers high-quality work on schedule."
+
+<br><br>
+<strong>- Michael Johnson</strong>
+
+</div>
+
+<div class="recommendation">
+
+"Josiah possesses excellent front-end development skills and always strives
+to improve his craft. His commitment to producing exceptional results is
+highly commendable."
+
+<br><br>
+<strong>- Emily Davis</strong>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Josiah | Professional Portfolio</p>
+
+</footer>
+
+<!-- HOME ICON BUTTON -->
+<a href="#home" class="iconbutton">
+<i class="fas fa-home"></i>
+</a>
+
+<script>
+
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".fade").forEach(section=>{
+observer.observe(section);
+});
+
+</script>
+
+</body>
+</html>
